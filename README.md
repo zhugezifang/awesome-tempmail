@@ -36,6 +36,7 @@
 以下是我们精心筛选的2025年最佳临时邮箱服务，全部支持即时使用，无需复杂注册：
 
 *    **[tempmailto.online](https://tempmailto.online/)** - 保护您的真实邮箱地址免受垃圾邮件和不必要消息的困扰。即时生成临时邮箱地址，实时接收邮件。
+*   **[mail.4w.ink](https://mail.4w.ink/)**：免费匿名临时邮箱，无需注册，支持中英文界面、自定义前缀与多域名后缀，邮件实时接收并自动清理，提供 API 与高级套餐。
 *   **[LinShiYouXiang.net](https://www.linshiyouxiang.net/)**：提供10分钟邮箱、24小时邮箱等多种临时邮箱服务，快速接收邮件，保护用户隐私。
 *   **[Temp-Mail.org](https://temp-mail.org/zh/)**：提供匿名临时邮箱地址，有效拦截垃圾邮件，保护真实邮箱。
 *   **[Tempm.com](https://tempm.com/)**：无需注册，提供自定义域名临时邮箱，具备实时自动接收邮件等特性。
